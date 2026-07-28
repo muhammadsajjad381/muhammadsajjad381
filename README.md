@@ -20,7 +20,7 @@ An Information Technology Graduate and passionate Full-Stack Engineer specializi
 
 ---
 
-### 📁 Featured Production Deployments
+###  Featured Production Deployments
 
 ####  [RecruitAi Intelligent Recruitment Suite](https://github.com/muhammadsajjad381/FYP-RecruitAI-System)
 - **Stack:** React, Node.js, Express, MongoDB
@@ -37,6 +37,6 @@ An Information Technology Graduate and passionate Full-Stack Engineer specializi
 ---
 
 ###  GitHub Metrics & Connect With Me
-- **Portfolio:** [msajjad-wdgu.vercel.app](https://msajjad-swart.vercel.app)
+- **Portfolio:** [msajjad-swart.vercel.app](https://msajjad-swart.vercel.app)
 -  **LinkedIn:** [linkedin.com/in/muhammadsajjad381](https://linkedin.com/in/muhammadsajjad381)
 -  **Email:** muhammadsajjad1328@gmail.com
